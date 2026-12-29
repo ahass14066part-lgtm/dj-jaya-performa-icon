@@ -1,0 +1,32 @@
+{
+  "id": "/dj-jaya-performa-icon/",
+  "name": "LAPORAN PERFORMA HARIAN DJ JAYA GROUP",
+  "short_name": "DJ Jaya Performa",
+  "description": "Dashboard Laporan Performa Harian 14 Lini Cabang DJ Jaya Group",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0F172A",
+  "theme_color": "#1E64D8",
+  "icons": [
+    {
+      "src": "./assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
